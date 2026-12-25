@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>aru_beauty.studio</title>
-<meta name="claude:search" content="Демо-сайт салона красоты aru_beauty.studio на русском языке, цены в тенге. Посетитель смотрит меню услуг, знакомится с мастерами, листает галерею и записывается онлайн: выбирает услугу, мастера, дату и время. Записи можно перенести или отменить. Нежная палитра из румяного, кремового и тёмно-сливового цветов, изящный шрифт с засечками, как у сайта студии красоты и спа.">
+<title>Zhamilia beauty studio</title>
+<meta name="claude:search" content="Демо-сайт салона красоты Zhamilia beauty studio на русском языке, цены в тенге. Посетитель смотрит меню услуг, знакомится с мастерами, листает галерею и записывается онлайн: выбирает услугу, мастера, дату и время. Записи можно перенести или отменить. Нежная палитра из румяного, кремового и тёмно-сливового цветов, изящный шрифт с засечками, как у сайта студии красоты и спа.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&subset=cyrillic&display=swap" rel="stylesheet">
@@ -261,6 +261,7 @@ textarea.input{resize:vertical;min-height:72px}
   .dates{grid-template-columns:repeat(4,minmax(0,1fr))}
   .book__lead{padding-left:0;border:0}
   .nav .btn--sm{padding:8px 16px}
+  .logo__word{font-size:21px}
   .foot__inner{grid-template-columns:1fr}
 }
 @media (max-width:420px){.nav .btn--sm{display:none}}
@@ -271,8 +272,8 @@ textarea.input{resize:vertical;min-height:72px}
 
 <header class="nav" id="nav">
   <div class="wrap nav__row">
-    <a class="logo" href="#top" data-scroll aria-label="aru_beauty.studio, наверх">
-      <img class="logo__img" src="logo.png" alt="" width="44" height="44"><span class="logo__word">aru_beauty.studio</span>
+    <a class="logo" href="#top" data-scroll aria-label="Zhamilia beauty studio, наверх">
+      <img class="logo__img" src="logo.png" alt="" width="44" height="44"><span class="logo__word">Zhamilia beauty studio</span>
     </a>
     <nav class="nav__links" id="navLinks" aria-label="Главное меню">
       <a href="#services" data-scroll>Услуги</a>
@@ -321,7 +322,7 @@ textarea.input{resize:vertical;min-height:72px}
   <div class="wrap team__inner">
     <div>
       <p class="eyebrow">Наши мастера</p>
-      <h2 class="display" id="teamT">Познакомьтесь с командой aru</h2>
+      <h2 class="display" id="teamT">Познакомьтесь с командой Zhamilia</h2>
       <hr class="rule">
       <p class="lead">Команда увлечённых мастеров, колористов и специалистов по уходу. Мы поможем вам выглядеть и чувствовать себя лучше всех.</p>
     </div>
@@ -393,9 +394,9 @@ textarea.input{resize:vertical;min-height:72px}
 
 <footer class="foot">
   <div class="wrap foot__inner">
-    <a class="logo" href="#top" data-scroll><img class="logo__img" src="logo.png" alt="" width="44" height="44"><span class="logo__word">aru_beauty.studio</span></a>
+    <a class="logo" href="#top" data-scroll><img class="logo__img" src="logo.png" alt="" width="44" height="44"><span class="logo__word">Zhamilia beauty studio</span></a>
     <div class="foot__vr"></div>
-    <div><h3>Как нас найти</h3><p>г. Алматы, ул. Абая, 100<br>+7 (700) 000-00-00<br>Instagram: aru_beauty.studio</p></div>
+    <div><h3>Как нас найти</h3><p>г. Алматы, ул. Абая, 100<br>+7 (700) 000-00-00</p></div>
     <div class="foot__vr"></div>
     <div><h3>Часы работы</h3><p>Пн – Сб 10:00 – 20:00<br>Вс 11:00 – 18:00</p></div>
     <div class="foot__vr"></div>
@@ -406,7 +407,7 @@ textarea.input{resize:vertical;min-height:72px}
       <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.600 3h-2.800v11.600a2.500 2.500 0 1 1-2.500-2.500c.3 0 .5 0 .8.100V9.300a5.300 5.300 0 1 0 4.500 5.300V8.800a6.600 6.600 0 0 0 3.800 1.200V7.200A3.900 3.900 0 0 1 16.600 3z"/></svg></a>
     </div>
   </div>
-  <p class="legal">aru_beauty.studio: демо-версия сайта. Записи хранятся только в вашем браузере. <button type="button" class="linkbtn" data-open="m-mine">Мои записи</button></p>
+  <p class="legal">Zhamilia beauty studio: демо-версия сайта. Записи хранятся только в вашем браузере. <button type="button" class="linkbtn" data-open="m-mine">Мои записи</button></p>
 </footer>
 
 <!-- MODAL: details -->
@@ -781,7 +782,7 @@ $('#detailsForm').addEventListener('submit',function(e){
   }
   var who=state.stylist==='any'?assign(slot,state.date):state.stylist;
   var old=state.resched?bookings.filter(function(b){return b.id===state.resched})[0]:null;
-  var b={id:'b'+Date.now()+Math.floor(Math.random()*1000),ref:old?old.ref:'ARU-'+ref(),service:state.service,stylist:who,date:state.date,start:state.time,name:name,phone:phone,email:email,note:note};
+  var b={id:'b'+Date.now()+Math.floor(Math.random()*1000),ref:old?old.ref:'ZHA-'+ref(),service:state.service,stylist:who,date:state.date,start:state.time,name:name,phone:phone,email:email,note:note};
   if(old)bookings=bookings.filter(function(x){return x.id!==old.id});
   bookings.push(b);saveBookings();writeLS(LS_C,{name:name,phone:phone,email:email});
   var wasResched=!!old;
